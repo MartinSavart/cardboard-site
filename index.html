@@ -375,13 +375,47 @@
             max-width: 1400px;
             padding-left: 5vw;
             display: flex;
-            justify-content: flex-start;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
         }
 
         .hero-content {
             position: relative;
             z-index: 1;
             max-width: 600px;
+            flex: 1;
+        }
+
+        .hero-product-image {
+            position: relative;
+            z-index: 1;
+            flex: 0 0 auto;
+            max-width: 380px;
+        }
+
+        .hero-product-image img {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(93, 58, 26, 0.25));
+            animation: floatChair 3s ease-in-out infinite;
+        }
+
+        @keyframes floatChair {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @media (max-width: 768px) {
+            .hero-product-image {
+                max-width: 220px;
+                margin: 0 auto 20px;
+            }
+            .hero > .container {
+                flex-direction: column-reverse;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
         }
 
         .hero-content .section-subtitle {
@@ -1849,6 +1883,7 @@
         <div class="container">
             <div class="hero-content">
                 <p class="section-subtitle">Meubles en carton éco-responsables</p>
+
                 <h1>Ton premier appart.<br><span class="highlight">Léger comme du carton.</span></h1>
                 <p class="hero-desc">
                     Meubles design, éco-responsables, à prix étudiant. Livrés en flat-pack, montés en 10 minutes, recyclables en fin d'études. Fabriqués en Alsace depuis 1888.
@@ -1875,6 +1910,9 @@
                         <div class="label">Montage</div>
                     </div>
                 </div>
+            </div>
+            <div class="hero-product-image">
+                <img src="chaise-carton.png" alt="Chaise design en carton ondulé Cardboard — meuble éco-responsable fabriqué en Alsace" loading="eager">
             </div>
         </div>
     </section>
