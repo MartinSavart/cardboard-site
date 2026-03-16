@@ -586,32 +586,22 @@
         }
 
         .product-image {
-            height: 240px;
+            height: 280px;
             background: linear-gradient(135deg, var(--kraft-pale), var(--kraft-light));
             display: flex;
-            flex-direction: column;
             align-items: center;
             justify-content: center;
-            color: var(--brun);
-            font-size: 0.85rem;
-            text-align: center;
-            padding: 16px;
             position: relative;
             overflow: hidden;
         }
-        .product-image::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 40%;
-            background: linear-gradient(transparent, rgba(255,248,240,0.3));
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
         }
-        .product-image .placeholder-label {
-            font-weight: 700;
-            font-size: 0.95rem;
-            margin-bottom: 4px;
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
         }
 
         .product-info {
@@ -1965,8 +1955,7 @@
                 <div class="product-card animate-on-scroll">
                     <span class="product-badge badge-bestseller">Best-seller</span>
                     <div class="product-image">
-                        <span class="placeholder-label">📸 Photo produit</span>
-                        <span>Table de chevet "Studio" en carton ondulé — ambiance chambre étudiante</span>
+                        <img src="produit-1-chevet.png" alt="Table de chevet Studio en carton ondulé — meuble design éco-responsable Cardboard" loading="lazy">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Table de chevet "Studio"</h3>
@@ -1984,8 +1973,7 @@
                 <div class="product-card animate-on-scroll">
                     <span class="product-badge badge-new">Nouveau</span>
                     <div class="product-image">
-                        <span class="placeholder-label">📸 Photo produit</span>
-                        <span>Étagère modulaire "Kubik" — 3 cubes empilables en carton</span>
+                        <img src="produit-2-etagere.png" alt="Étagère modulaire Kubik en carton ondulé — 3 cubes empilables design Cardboard" loading="lazy">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Étagère modulaire "Kubik"</h3>
@@ -2002,8 +1990,7 @@
                 <!-- Produit 3 -->
                 <div class="product-card animate-on-scroll">
                     <div class="product-image">
-                        <span class="placeholder-label">📸 Photo produit</span>
-                        <span>Bureau "Flat" — plan de travail épuré en carton ondulé renforcé</span>
+                        <img src="produit-3-bureau.png" alt="Bureau Flat en carton ondulé renforcé — plan de travail design Cardboard" loading="lazy">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Bureau "Flat"</h3>
@@ -2021,8 +2008,7 @@
                 <div class="product-card animate-on-scroll" id="packs">
                     <span class="product-badge badge-promo">-20%</span>
                     <div class="product-image">
-                        <span class="placeholder-label">📸 Photo produit</span>
-                        <span>Pack "Premier Appart" — chevet + étagère dans un studio meublé</span>
+                        <img src="produit-4-pack.png" alt="Pack Premier Appart Cardboard — chevet et étagère en carton design pour studio étudiant" loading="lazy">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Pack "Premier Appart"</h3>
